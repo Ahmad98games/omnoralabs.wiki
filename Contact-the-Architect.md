@@ -1,0 +1,1 @@
+"If you have a radical idea that challenges the Kernel, DM me. I value logic over hierarchy
